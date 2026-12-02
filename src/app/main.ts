@@ -13,6 +13,7 @@ let generation=0;
 async function renderApp(): Promise<void> {
   const oldLink=legacyRedirect(location.hash);
   if(oldLink)history.replaceState(null,'',oldLink);
+  if(!location.hash || location.hash==='#/' || location.hash==='#') history.replaceState(null,'', '#/mon/tthcm');
   const route=resolveRoute(location.hash),token=++generation;
   if(route.kind==='subject'&&active?.id===route.subjectId){active.controller.render();return;}
   active?.controller.dispose();active=null;
