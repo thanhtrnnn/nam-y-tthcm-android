@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1",
-    "check": "tsc --noEmit && node scripts/content/validate.mjs",
+    "check": "tsc --noEmit && node scripts/content/tthcm/validate.mjs",
     "test": "node --experimental-strip-types --test tests/core/*.test.ts",
     "test:e2e": "playwright test",
     "build": "npm run check && vite build",
